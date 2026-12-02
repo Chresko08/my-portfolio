@@ -93,7 +93,7 @@ const Contact = ({ viewMode }) => {
 
                         {/* Contact Form */}
                         <form 
-                            action="https://formspree.io/f/mqaeveqe" 
+                            action="https://formspree.io/f/xppdvybq" 
                             method="POST"
                             style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}
                         >
